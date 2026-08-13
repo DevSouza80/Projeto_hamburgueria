@@ -1,0 +1,295 @@
+@media screen  and (max-width:1366px) {
+
+.pulse-hours {
+    top:570px;
+   
+}
+
+}
+
+@media screen  and (max-width:1227px) {
+
+section.session-tree .flex-position {
+   flex-wrap: wrap;
+}
+
+
+}
+
+@media screen  and (max-width:1256px) {
+
+ section.session-one .flex-position {
+    flex-wrap: wrap;
+}
+
+}
+
+
+@media screen  and (max-width:1215px) {
+
+.about-imagem img {
+   width:440px;
+   height:598px;
+    
+}
+
+}
+
+@media screen  and (max-width:1187px) {
+
+.grid-Testimonials {
+    grid-template-columns: repeat(2, 1fr);
+    max-width:800px;
+    margin: 45px auto;
+}
+
+.sub-four h3 {
+    font-size: 1.4rem;
+    text-align: center;
+}
+
+
+.title-four h2 {
+    font-size: 2.8rem;
+    max-width:480px;
+    margin: 10px auto;
+}
+
+}
+
+@media screen  and (max-width:1097px) {
+
+.about-imagem img {
+   width:360px;
+   height:598px;
+    
+}
+
+
+
+
+}
+
+@media screen and (max-width:1021px) {
+section.session-two .flex-position {
+    flex-direction:column;
+    align-items: center;
+    justify-content: center;
+}
+
+.about-imagem img {
+   width:550px;
+   height:598px;
+    
+}
+
+.sigma-row {
+    text-align: center;
+}
+
+.sigma-row h3 {
+    font-size: 1.4rem;
+}
+
+.title-row h2 {
+    font-size: 2.8rem;
+    max-width:480px;
+    margin: 0 auto;
+}
+
+.text-prime p {
+    font-size: 1rem;
+    max-width: 550px;
+    margin: 0 auto;
+    line-height:28px;
+    margin-bottom:0.8rem;
+}
+
+.border-rift  {
+    width: 550px;
+    height:2px;
+    background-color:var( --color-sixteen);
+    margin: 0 auto;
+}
+
+.blaze-area {
+    justify-content: center;
+}
+
+}
+
+
+
+
+@media screen  and (max-width:968px) {
+
+ section.session-one .flex-position {
+   justify-content: center;
+}
+}
+
+@media screen  and (max-width:899px) {
+
+section.session-tree .flex-position {
+   flex-wrap: wrap;
+   justify-content: center;
+}
+
+.lumo-lay h3 {
+   text-align: center;
+}
+
+.title-tree h2 {
+    font-size: 2.3rem;
+    max-width:400px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.text-tree p {
+    font-size: 1rem;
+    max-width: 420px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.title-four h2 {
+    font-size: 2.3rem;
+    max-width:400px;
+    margin: 10px auto;
+    text-align: center;
+}
+
+
+
+}
+
+@media screen  and (max-width:820px) {
+nav.nav-desktop ul {
+    display:none;
+}
+
+.menu-mobile {
+display:block;
+}
+
+}
+
+@media screen  and (max-width:795px) {
+
+.grid-Testimonials {
+    grid-template-columns: repeat(1, 1fr);
+    max-width:370px;
+    margin: 45px auto;
+}
+
+}
+
+@media screen  and (max-width:665px){
+
+    
+.left-information {
+    padding: 120px 2%;
+}
+
+.pulse-hours {
+    top:567px;
+   
+}
+
+}
+
+@media screen  and (max-width:629px) {
+
+.border-fil {
+    width:445px;
+    height: 575px;
+}
+
+.about-imagem {
+    width: 98%;
+    height:100vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+
+}
+
+
+@media screen  and (max-width:591px) {
+
+.left-information {
+   text-align: center;
+}
+
+.left-information .grop-details {
+   margin: 0 auto;
+}
+
+.title-main h1 {
+    font-size: 3.8rem;
+    max-width: 480px;
+    margin: 10px auto;
+
+}
+
+.text-main p {
+    font-size: 1rem;
+    max-width: 450px;
+    margin: 10px auto;
+}
+
+.wrapper-btns {
+   justify-content: center;
+}
+
+}
+
+
+@media screen  and (max-width:585px) {
+
+.title-row h2 {
+    font-size: 2rem;
+    max-width:450px; 
+}
+
+
+.text-prime p {
+    max-width: 440px;
+    text-align: justify;
+
+}
+
+.border-rift  {
+    width: 450px;
+    
+}
+
+.still-zone p {
+    font-size: 0.8rem;
+}
+
+
+.pulse-wix p {
+    font-size: 0.8rem;
+
+}
+
+.glide-nitro p {
+    font-size: 0.8rem;
+
+}
+
+}
+
+@media screen  and (max-width:575px){
+.about-imagem img {
+   width:460px;
+   height:598px;
+    
+}
+}
+
+
